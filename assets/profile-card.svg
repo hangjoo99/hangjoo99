@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="715" viewBox="0 0 600 715" role="img" aria-labelledby="t d">
+  <title id="t">HangJoo — README.md</title>
+  <desc id="d">Hi, I'm HangJoo. Biomedical Engineering × Artificial Intelligence. Selected work: NutriSight (Prototype), SentiMed (In Progress), BME Study (In Progress). Portfolio is under construction.</desc>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Helvetica Neue",Arial,sans-serif}
+    .w{fill:#fff}.g1{fill:#d4d4d4}.g2{fill:#8f8f8f}
+    .b{font-weight:700}
+    .tag{fill:#1c1c1c;stroke:#3a3a3a}
+    .ln{stroke:#2a2a2a;stroke-width:1}
+  </style>
+  <rect x=".5" y=".5" width="599" height="714" rx="22" fill="#0a0a0a" stroke="#2a2a2a"/>
+
+  <text x="32" y="50" class="w b" font-size="15" letter-spacing=".3">HANGJOO / README.md</text>
+  <path transform="translate(536 33) scale(1.5)" fill="#fff" d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/>
+  <line x1="32" y1="72" x2="568" y2="72" class="ln"/>
+
+  <text x="32" y="150" class="w b" font-size="52" letter-spacing="-1">Hi, I'm HangJoo.</text>
+  <text x="32" y="190" class="g1" font-size="17">Biomedical Engineering × Artificial Intelligence</text>
+  <text x="32" y="224" class="g2" font-size="15">Learning, building, and documenting intelligent systems.</text>
+
+  <g font-size="13" font-weight="600" text-anchor="middle">
+    <rect class="tag" x="32" y="246" width="74" height="32" rx="8"/><text class="w" x="69" y="267">Python</text>
+    <rect class="tag" x="116" y="246" width="96" height="32" rx="8"/><text class="w" x="164" y="267">AI Agents</text>
+    <rect class="tag" x="222" y="246" width="52" height="32" rx="8"/><text class="w" x="248" y="267">RAG</text>
+    <rect class="tag" x="284" y="246" width="127" height="32" rx="8"/><text class="w" x="347.5" y="267">Healthcare AI</text>
+  </g>
+  <line x1="32" y1="306" x2="568" y2="306" class="ln"/>
+
+  <text x="32" y="345" class="w b" font-size="18">Selected Work</text>
+
+  <text x="32" y="385" class="w b" font-size="16">NutriSight</text>
+  <text x="32" y="407" class="g2" font-size="14">AI-Assisted Nutrition Management</text>
+  <rect x="498" y="379" width="70" height="26" rx="6" fill="#222"/><text x="533" y="396" text-anchor="middle" class="g1" font-size="12" font-weight="600">Prototype</text>
+
+  <text x="32" y="443" class="w b" font-size="16">SentiMed</text>
+  <text x="32" y="465" class="g2" font-size="14">Medical Device Monitoring</text>
+  <rect x="486" y="437" width="82" height="26" rx="6" fill="#222"/><text x="527" y="454" text-anchor="middle" class="g1" font-size="12" font-weight="600">In Progress</text>
+
+  <text x="32" y="501" class="w b" font-size="16">BME Study</text>
+  <text x="32" y="523" class="g2" font-size="14">Biomedical Engineering Learning Platform</text>
+  <rect x="486" y="495" width="82" height="26" rx="6" fill="#222"/><text x="527" y="512" text-anchor="middle" class="g1" font-size="12" font-weight="600">In Progress</text>
+
+  <line x1="32" y1="553" x2="568" y2="553" class="ln"/>
+
+  <rect x="32.5" y="575.5" width="535" height="108" rx="14" fill="none" stroke="#5a5a5a" stroke-dasharray="5 5"/>
+  <g fill="none" stroke="#fff" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="52" y="602" width="24" height="12" rx="2"/>
+    <path d="M58 602l-4 12M66 602l-4 12M74 602l-4 12M56 614v6M72 614v6"/>
+  </g>
+  <text x="90" y="615" class="w b" font-size="17">Portfolio — Under Construction</text>
+  <text x="52" y="647" class="g1" font-size="14">A new interactive portfolio experience is being built.</text>
+  <text x="52" y="668" class="g2" font-size="12">Public launch: not announced.</text>
+</svg>
