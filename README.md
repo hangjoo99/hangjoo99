@@ -8,12 +8,14 @@
 
 ### PROJECTS
 
-| Project | What I'm building | Status |
-| :--- | :--- | :--- |
-| **[NutriSight](https://github.com/hangjoo99/NutriSight)** | 식사 전·후 이미지와 근거 검색을 활용한 AI 영양관리 지원 프로토타입 | **Prototype** |
-| **[SentiMed](https://github.com/hangjoo99/SentiMed)** | 의료기기 상태 모니터링 및 AI 기반 점검 워크플로 | **In progress** |
-| **[BME Study](https://github.com/hangjoo99/project-bme)** | 의공기사 학습을 위한 웹 기반 학습 도구 | **In progress** |
-| **[HangJoo's Lab](https://github.com/hangjoo99/HangJoo)** | 기술 학습·실험·개발 과정을 정리하는 블로그 | **Ongoing** |
+- **[NutriSight](https://github.com/hangjoo99/NutriSight)** — `Prototype`  
+  식사 전·후 이미지와 근거 검색을 활용한 AI 영양관리 지원 프로토타입
+- **[SentiMed](https://github.com/hangjoo99/SentiMed)** — `In progress`  
+  의료기기 상태 모니터링 및 AI 기반 점검 워크플로
+- **[BME Study](https://github.com/hangjoo99/project-bme)** — `In progress`  
+  의공기사 학습을 위한 웹 기반 학습 도구
+- **[HangJoo's Lab](https://github.com/hangjoo99/HangJoo)** — `Ongoing`  
+  기술 학습·실험·개발 과정을 정리하는 블로그
 
 ### ABOUT
 
